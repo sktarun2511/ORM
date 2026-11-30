@@ -1,5 +1,6 @@
 # Ex02 Django ORM Web Application
-## Date: 2026-11-30
+##REG NO: 26015012
+## Date: 30-11-2026
 
 ## AIM
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
