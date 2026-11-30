@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-##REG NO: 26015012
+## REG NO: 26015012
 ## Date: 30-11-2026
 
 ## AIM
