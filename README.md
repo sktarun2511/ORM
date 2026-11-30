@@ -6,11 +6,6 @@ To develop a Django application to manage an online food delivery platform like 
 
 
 
-## ENTITY RELATIONSHIP DIAGRAM
-
-![Entity Relationship Diagram](screenshots/ER_Diagram.png)
-
-
 ## DESIGN STEPS
 
 ### STEP 1:
