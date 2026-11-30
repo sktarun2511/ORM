@@ -23,7 +23,28 @@ Execute Django admin and create details for 10 books
 
 ## PROGRAM
 
-![Program Code](screenshots/Program_Code.png)
+```
+admin.py
+
+from django.contrib import admin
+from .models import FoodOrder,FoodOrderAdmin
+admin.site.register(FoodOrder,FoodOrderAdmin)
+
+models.py
+
+from django.db import models
+from django.contrib import admin
+
+class FoodOrder(models.Model):
+    customer_name=models.CharField(max_length=20,help_text="Customer Name")
+    food_name=models.CharField(max_length=20)
+    quantity=models.IntegerField()
+    price=models.IntegerField()
+    order_date=models.DateTimeField(auto_now_add=True)
+
+class FoodOrderAdmin(admin.ModelAdmin):
+    list_display=('customer_name','food_name','quantity','price','order_date')
+```
 
 
 ## OUTPUT
